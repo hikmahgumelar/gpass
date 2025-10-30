@@ -2,7 +2,7 @@
 
 ## Features
 ### - Can copy to clipboard
-### - The gpassdb file will be automatically created after adding the first server. 
+### - The gpassdb file will be automatically created after adding the first server.
 ### - The gpassdb file is located at /home/$USER/.gpassdb
 
 ```
@@ -22,7 +22,7 @@ Notes:
   - Clipboard is cleared after 30s.
 ```
 
-## How To build 
+## How To build
 
-### 1. go build -o gpass main.go 
+### 1. go build -o gpass main.go
 ### 2. mv gpass /usr/local/bin/
