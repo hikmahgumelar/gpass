@@ -1,8 +1,8 @@
-# gpass is an cli app to manage password 
+## gpass is an cli app to manage password 
 
-#Feature
-## - Can copy to clipboard 
-## - File gpassdb will automate created after add fist server, the location of file gpassdb at /home/$USER/.gpassdb
+## Feature
+### - Can copy to clipboard 
+### - File gpassdb will automate created after add fist server, the location of file gpassdb at /home/$USER/.gpassdb
 
 ```
 gpass (server-based) usage:
@@ -21,11 +21,7 @@ Notes:
   - Clipboard is cleared after 30s.
 ```
 
-# How To build 
+## How To build 
 
-## 1. go build -o gpass main.go 
-## 2. mv gpass /usr/local/bin/
-## 3. File of 
-=======
-# Gpass
-
+### 1. go build -o gpass main.go 
+### 2. mv gpass /usr/local/bin/
