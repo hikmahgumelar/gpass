@@ -1,8 +1,9 @@
-## gpass is an cli app to manage password 
+## gpass is a CLI app to manage passwords
 
-## Feature
-### - Can copy to clipboard 
-### - File gpassdb will automate created after add fist server, the location of file gpassdb at /home/$USER/.gpassdb
+## Features
+### - Can copy to clipboard
+### - The gpassdb file will be automatically created after adding the first server. 
+### - The gpassdb file is located at /home/$USER/.gpassdb
 
 ```
 gpass (server-based) usage:
