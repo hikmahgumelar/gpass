@@ -21,9 +21,11 @@ Notes:
   - Clipboard is cleared after 30s.
 ```
 
-
 # How To build 
 
 ## 1. go build -o gpass main.go 
 ## 2. mv gpass /usr/local/bin/
 ## 3. File of 
+=======
+# Gpass
+
