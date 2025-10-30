@@ -1,0 +1,6 @@
+.env
+.gpassdb
+*/.gpassdb
+*/.env
+*.git
+*/.git
